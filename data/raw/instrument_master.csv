@@ -1,0 +1,12 @@
+instrument_id,ticker,asset_class,sector,country,currency,risk_factor_id,is_active
+AAPL_US,AAPL,Equity,Technology,US,USD,RF_US_TECH,True
+MSFT_US,MSFT,Equity,Technology,US,USD,RF_US_TECH,True
+JPM_US,JPM,Equity,Financials,US,USD,RF_US_FIN,True
+GS_US,GS,Equity,Financials,US,USD,RF_US_FIN,True
+UST10Y,UST10Y,Bond,Rates,US,USD,RF_US_RATES,True
+GER10Y,GER10Y,Bond,Rates,DE,EUR,RF_EU_RATES,True
+EURUSD,EURUSD,FX,FX,EU,USD,RF_FX_EURUSD,True
+GBPUSD,GBPUSD,FX,FX,UK,USD,RF_FX_GBPUSD,True
+GOLD_SPOT,XAU,Commodity,Metals,GLOBAL,USD,RF_GOLD,True
+OIL_WTI,WTI,Commodity,Energy,US,USD,RF_OIL,True
+OLD_BOND,OLDB,Bond,Credit,US,USD,RF_US_CREDIT,False
